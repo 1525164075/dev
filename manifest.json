@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "CSS Box Inspector & Network Tracer",
+  "description": "Visualize CSS box metrics and correlate clicks with outgoing network requests without leaving the page.",
+  "version": "0.1.0",
+  "permissions": [
+    "scripting",
+    "tabs",
+    "activeTab",
+    "storage",
+    "debugger"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Network Request Tracer"
+  },
+  "commands": {
+    "toggle-css-inspector": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "Toggle CSS Box Inspector on the current tab"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "contentScript.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ]
+}

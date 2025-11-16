@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CSS Box Inspector</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <h1>CSS Box Inspector</h1>
+      <button id="toggleButton" class="toggle-btn off">Start Inspecting</button>
+      <div id="status" class="status">Inspector is inactive for this tab.</div>
+      <p class="hint">
+        While active, move the mouse to preview any element, click to lock the
+        measurement, use Shift+Click to resume, and press Esc to exit the mode.
+      </p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light dark;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  font-size: 14px;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  min-width: 260px;
+  background: #111827;
+  color: #f9fafb;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+h1 {
+  font-size: 16px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.toggle-btn {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border 0.2s ease;
+}
+
+.toggle-btn.on {
+  background: #22c55e;
+  color: #0b1a13;
+  border-color: #16a34a;
+}
+
+.toggle-btn.off {
+  background: transparent;
+  color: #f9fafb;
+}
+
+.hint {
+  font-size: 12px;
+  line-height: 1.4;
+  color: rgba(249, 250, 251, 0.7);
+  margin: 0;
+}
